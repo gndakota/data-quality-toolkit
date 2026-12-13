@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-quality-toolkit"
+dynamic = ["version"]
+description = "Check CRM data quality and reconcile CSV exports with JSON and offline HTML reports"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+dqtool = "dqtool.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/gndakota/data-quality-toolkit"
+Issues = "https://github.com/gndakota/data-quality-toolkit/issues"
+
+[tool.setuptools]
+packages = ["dqtool"]
+
+[tool.setuptools.dynamic]
+version = {attr = "dqtool.__version__"}
+
+[tool.setuptools.package-data]
+dqtool = ["report.css"]

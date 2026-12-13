@@ -1,0 +1,9 @@
+contact_id,email,signup_date,orders,lifetime_value,opted_in
+C001,alex@example.com,2024-02-29,3,155.00,true
+C002,,2024-03-01,1,29.00,false
+C003,sam@example.org,2024-02-30,2,49.50,true
+C003,sam@example.org,2024-03-02,2,49.50,true
+C004,lee@example.net,2024-03-04,0,0.00,false
+C004,lee@example.net,2024-03-04,0,0.00,false
+C005,jo@example.com,2024-03-05,two,35.00,unknown
+C006,kai@example.org,2024-03-06,1,19.90,true

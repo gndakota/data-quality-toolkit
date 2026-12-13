@@ -1,0 +1,2 @@
+include examples/contacts.csv examples/payments.csv examples/report.csv examples/demo.py
+include tests/smoke_install.py

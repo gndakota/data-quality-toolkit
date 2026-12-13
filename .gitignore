@@ -1,0 +1,14 @@
+__pycache__/
+*.egg-info/
+.venv/
+dist/
+build/
+.env
+*.csv
+!examples/payments.csv
+!examples/report.csv
+!examples/contacts.csv
+.ruff_cache/
+reports/
+*.html
+*.json
